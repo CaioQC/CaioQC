@@ -21,8 +21,8 @@ Cursando o 7º semestre na **Universidade Católica de Brasília**, estou sempre
 </p>
 
 ## Minhas Estatísticas
-![Caio's GitHub stats](https://github-readme-stats.vercel.app/api?username=CaioQC&show_icons=true&theme=tokyonight&hide_title=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CaioQC&layout=compact&theme=tokyonight&hide=html)
+![Caio's GitHub stats](https://github-readme-stats-eight-tan-95.vercel.app/api?username=CaioQC&show_icons=true&theme=buefy&include_all_commits=true&locale=pt-Br)
+![Top Langs](https://github-readme-stats-eight-tan-95.vercel.app/api/top-langs/?username=CaioQC&layout=compact&langs_count=7&theme=buefy&locale=pt-Br)
 
 ## Formas de contato
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caioq2004@gmail.com)
