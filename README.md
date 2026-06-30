@@ -4,7 +4,7 @@ Estudante de Engenharia de Software
 ## Sobre mim
 Sou um estudante de Engenharia de Software apaixonado por tecnologia e desenvolvimento back-end. Atualmente, estou aprofundando meus conhecimentos em **Node.js** e **Java** para construir aplicações eficientes e escaláveis.
 
-Cursando o 7º semestre na **Universidade Católica de Brasília**, estou sempre em busca de novos desafios e oportunidades para colaborar em projetos inovadores.
+Cursando o último semestre na **Universidade Católica de Brasília**, estou sempre em busca de novos desafios e oportunidades para colaborar em projetos inovadores.
 
 
 ## Ferramentas e Tecnologias
