@@ -1,7 +1,7 @@
 # Olá! Eu me chamo Caio.
 
 ## Sobre mim
-Sou desenvolvedor back-end formado em Engenharia de Software pela Universidade Católica de Brasília. Atuo como desenvolvedor júnior há quase um ano com TypeScript e AdonisJS no desenvolvimento de APIs e aplicações web, e também tenho base em Java com Spring Boot.
+Sou desenvolvedor back-end formado em Engenharia de Software pela Universidade Católica de Brasília. Atuo como desenvolvedor júnior com TypeScript e AdonisJS no desenvolvimento de APIs e aplicações web, e também tenho base em Java com Spring Boot.
 
 
 ## Ferramentas e Tecnologias
